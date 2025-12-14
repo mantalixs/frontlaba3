@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна №3 | Float vs Flexbox (Виправлено)</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: #0056b3;
+            margin: 30px 0 20px;
+        }
+
+        .layout-container {
+            width: 900px;
+            margin: 40px auto;
+            border: 1px solid #ccc;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+            padding: 0;
+        }
+
+        .block {
+            text-align: center;
+            font-size: 2em;
+            color: #fff;
+            padding: 20px;
+        }
+
+        .header-image, .footer-image {
+            background-color: #00bcd4;
+            width: 100%;
+            height: 100px;
+            line-height: 60px;
+        }
+
+        .text-left {
+            background-color: #9c27b0;
+            width: 60%;
+            height: 300px;
+            line-height: 260px;
+        }
+
+        .text-right {
+            background-color: #81d4fa;
+            width: 40%;
+            height: 300px;
+            line-height: 260px;
+        }
+
+        .float-wrapper {
+            overflow: hidden;
+        }
+
+        .float-wrapper .float-element {
+            float: left;
+        }
+
+        .clearfix-separator {
+            clear: both;
+            margin: 30px 0;
+        }
+
+        .flex-wrapper {
+            display: flex;
+            height: 300px;
+        }
+
+    </style>
+</head>
+<body>
+
+<h1>Лабораторна робота №3: Блочна верстка (Варіант 1)</h1>
+
+<h2>Завдання 1: Верстка за допомогою FLOAT</h2>
+
+<main class="layout-container">
+    <header class="block header-image">
+        Img.
+    </header>
+
+    <section class="float-wrapper">
+        <div class="block text-left float-element">
+            Text (60%)
+        </div>
+        <div class="block text-right float-element">
+            Text (40%)
+        </div>
+    </section>
+
+    <footer class="block footer-image">
+        Img.
+    </footer>
+</main>
+
+<hr class="clearfix-separator">
+
+<h2>Завдання 2: Верстка за допомогою FLEXBOX</h2>
+
+<main class="layout-container">
+    <header class="block header-image">
+        Img.
+    </header>
+
+    <section class="flex-wrapper">
+        <div class="block text-left flex-element">
+            Text (60%)
+        </div>
+        <div class="block text-right flex-element">
+            Text (40%)
+        </div>
+    </section>
+
+    <footer class="block footer-image">
+        Img.
+    </footer>
+</main>
+
+</body>
+</html>
